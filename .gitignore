@@ -1,0 +1,10 @@
+.DS_Store
+
+# Generated catalogue files are published as GitHub Release assets, not Git objects.
+/catalogues/france/*.sqlite
+/catalogues/france/*.sqlite-*
+/catalogues/france/*.db
+/catalogues/france/*.db-*
+/catalogues/france/*.csv.gz
+/catalogues/france/*.part
+/catalogues/france/*.building
